@@ -1,0 +1,11 @@
+# Скомпилированные файлы
+Debug/
+*.o
+*.d
+
+# Исполняемые файлы тестов
+test_modAlphaCipher
+test_routeCipher
+
+# Служебные файлы CodeLite
+.codelite/
